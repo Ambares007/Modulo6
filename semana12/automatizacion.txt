@@ -1,0 +1,7 @@
+Alerta de Veeduría: Se ha registrado una nueva causa comunitaria.
+Descripcion:Las luminarias del costado norte están fuera de servicio desde hace una semana, generando inseguridad nocturna. 
+Título: Reparación de luminarias en el Parque Central. 
+Categoría: Espacio Público. 
+ID: CAU-2026-001. 
+
+Por favor, absténgase de compatir, filtrar, o enviar datos sensibles y de caracter privado. 
