@@ -1,0 +1,15 @@
+-Registro de la causa: Un ciudadano accede a la plataforma y completa el formulario con el título, 
+descripción y categoría de la problemática detectada.
+
+-Almacenamiento en base de datos: El sistema valida la información y guarda la nueva causa en la
+ base de datos, asignándole un ID único y un estado inicial de "pendiente".
+
+-Visualización y apoyo: Los demás ciudadanos navegan por el catálogo de causas disponibles y, al
+ encontrar una que deseen respaldar, hacen clic en el botón de "Apoyar".
+
+-Conteo de respaldo: El sistema registra cada nuevo apoyo vinculado a la causa correspondiente
+ y actualiza en tiempo real el contador total de respaldos ciudadanos.
+
+-Generación de petición: Una vez que la causa alcanza un umbral determinado de apoyos, el
+ sistema automatiza la compilación de la información y genera un documento PDF oficial, listo
+ para ser presentado ante las autoridades competentes.
