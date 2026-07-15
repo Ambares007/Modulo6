@@ -1,0 +1,19 @@
+Entidad: Causa
+Campos principales:
+Id: CAU-001
+Titulo:Reparación de luminarias en el Parque Central
+Descripcion: Las luminarias del costado norte están fuera de servicio desde hace una semana, generando inseguridad nocturna.
+Fecha: 2026-07-15 13:40:00
+
+Propósito: Almacenar de forma organizada las problemáticas reportadas por los ciudadanos para que puedan ser 
+visualizadas, analizadas y gestionadas por el equipo de veeduría.
+
+
+Entidad: Apoyo
+Campos principales:
+id: APO-502
+causa_id: CAU-001
+nombre: Hector Augusto
+fecha: 2026-07-15 14:05:00
+Propósito: Registrar el respaldo cuantitativo de la comunidad hacia una causa específica, permitiendo medir el 
+impacto social y el nivel de interés ciudadano en cada iniciativa.
