@@ -1,0 +1,13 @@
+Durante este curso, aprendí que la tecnología, más allá de ser una herramienta técnica, 
+actúa como un puente fundamental para estructurar la participación ciudadana y fortalecer
+la organización comunitaria. Comprendí que el uso de metodologías ágiles permite desglosar
+problemas sociales complejos en tareas manejables, lo que transforma la intención de 
+cambio en acciones medibles y concretas. La implementación de bases de datos y sistemas de
+automatización, como las notificaciones por Telegram, no solo optimiza la eficiencia operativa
+de los procesos de veeduría, sino que también democratiza el acceso a la información. 
+Además, descubrí que la seguridad y la protección de datos no son elementos opcionales, sino 
+pilares de una gobernanza digital responsable que respeta la privacidad de los usuarios. 
+En conclusión, el desarrollo de software aplicado a causas sociales me enseñó que la clave 
+para la organización comunitaria efectiva radica en la capacidad de combinar el rigor técnico
+ con una visión profundamente humana, logrando sistemas que sean, a la vez, robustos, 
+ transparentes y profundamente útiles para la sociedad.
